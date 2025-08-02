@@ -1,0 +1,2 @@
+# Investsense
+AI trading 
